@@ -1,1 +1,1 @@
-web: gunicorn onlinelearning.wsgi
+web: python manage.py migrate && python manage.py collectstatic --noinput && gunicorn onlinelearning.wsgi
